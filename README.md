@@ -1,4 +1,3 @@
-
 A decentralized cross-border payment system for remote work stipends built on Stacks blockchain. RemotePay enables companies to distribute tokenized stipends to remote employees globally, providing transparent, automated, and efficient payroll management.
 
 ## 🌟 Overview
